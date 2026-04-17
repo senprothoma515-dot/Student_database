@@ -1,0 +1,7 @@
+(101, 'Rahul', 22, 'Bcom')
+(102, 'Priya', 21, 'BBA')
+(103, 'Nishant', 22, 'Btech')
+(104, 'Prothoma', 20, 'Btech')
+(105, 'Nisha', 21, 'BBA')
+(106, 'Ragini', 23, 'Bcom')
+(107, 'Aditi', 20, 'BBA')
